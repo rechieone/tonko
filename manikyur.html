@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru" data-photo-mode="local">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="icons/favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Маникюр в Уфе · Тонко</title>
+  <meta name="description" content="Маникюр в Уфе. Студия Тонко, Уфа, Пушкина, 56. Ежедневно с 10:00 до 21:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=studio18">
+  <link rel="stylesheet" href="chat.css?v=2">
+</head>
+<body>
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Тонко — на главную">
+        <img src="icons/tonko-studio.svg" width="152" height="41" alt="Тонко">
+        <span class="logo__tag">ресницы · маникюр · педикюр</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="resnitsy.html" class="nav__link">Ресницы</a>
+        <a href="manikyur.html" aria-current="page" class="nav__link nav__link--active">Маникюр</a>
+        <a href="pedikyur.html" class="nav__link">Педикюр</a>
+        <a href="ceny.html" class="nav__link">Цены</a>
+        <a href="raboty.html" class="nav__link">Работы</a>
+        <a href="mastera.html" class="nav__link">Мастера</a>
+        <a href="akcii.html" class="nav__link">Акции</a>
+        <a href="kontakty.html" class="nav__link">Контакты</a>
+        <div class="nav__phone">
+          <a href="tel:+73472000000" class="nav__phone-number">+7 (347) 200-00-00</a>
+          <span class="nav__phone-note">Ежедневно 10:00–21:00</span>
+        </div>
+      </nav>
+
+      <div class="header__right">
+        <div class="header__phone">
+          <a href="tel:+73472000000" class="header__phone-number">+7 (347) 200-00-00</a>
+          <span class="header__phone-note">Ежедневно 10:00–21:00</span>
+        </div>
+        <button class="btn btn--primary" data-open-booking>Записаться</button>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="innerPage" data-group="1"><div class="container intro"><a href="index.html">← Главная</a><h1>Маникюр в Уфе</h1></div><div class="container lead"><div><p>Можно оставить ногти короткими, добавить цвет или изменить длину. Покажите мастеру понравившийся дизайн из галереи.</p><button class="btn btn--primary" data-open-booking data-pick="mani">Записаться</button></div><div class="service-card__photo"><img src="photos/services-natural.webp" alt="Маникюр" class="crop-mani"></div></div><section class="container detail"><h2>Что входит в стоимость</h2><div class="tabs"><button data-tab="Маникюр">Маникюр</button><button data-tab="Покрытие">Покрытие</button><button data-tab="Наращивание ногтей">Наращивание ногтей</button><button data-tab="Дизайн">Дизайн</button></div><article class="priceLine" data-panel="Маникюр"><div><h3>Маникюр без покрытия</h3><p>Придадим форму, обработаем кутикулу и нанесём крем.</p></div><span>1 ч</span><b>от 1 200 ₽</b><button class="btn btn--primary" data-open-booking data-pick="mani">Записаться</button></article><article class="priceLine" data-panel="Маникюр"><div><h3>Маникюр с покрытием</h3><p>Включает снятие старого покрытия, маникюр и однотонный гель-лак.</p></div><span>2 ч</span><b>от 2 000 ₽</b><button class="btn btn--primary" data-open-booking data-pick="manigel">Записаться</button></article><article class="priceLine" data-panel="Покрытие"><div><h3>Укрепление гелем</h3><p>Выравниваем и укрепляем ногтевую пластину.</p></div><span>30 мин</span><b>от 500 ₽</b><button class="btn btn--primary" data-open-booking data-pick="strength">Записаться</button></article><article class="priceLine" data-panel="Покрытие"><div><h3>Снятие покрытия на руках</h3><p>Снимаем гель-лак без нового покрытия.</p></div><span>30 мин</span><b>300 ₽</b><button class="btn btn--primary" data-open-booking data-pick="geloff">Записаться</button></article><article class="priceLine" data-panel="Наращивание ногтей"><div><h3>Наращивание ногтей</h3><p>Подбираем форму и длину. Цветное покрытие уже в цене.</p></div><span>3 ч</span><b>от 3 500 ₽</b><button class="btn btn--primary" data-open-booking data-pick="nails">Записаться</button></article><article class="priceLine" data-panel="Наращивание ногтей"><div><h3>Коррекция ногтей</h3><p>Подпил, обновление формы и покрытия.</p></div><span>2 ч 30 мин</span><b>от 2 800 ₽</b><button class="btn btn--primary" data-open-booking data-pick="refill">Записаться</button></article><article class="priceLine" data-panel="Дизайн"><div><h3>Дизайн одного ногтя</h3><p>Рисунок или стразы. Френч на все ногти стоит 300 ₽.</p></div><span>по запросу</span><b>от 100 ₽</b><button class="btn btn--primary" data-open-booking data-pick="art">Записаться</button></article><a class="more" href="ceny.html">Весь прайс →</a></section><section class="container detail"><h2>От чего зависит цена</h2>Маникюр с цветом и снятием стоит от 2 000 ₽, с френчем — от 2 300 ₽. При наращивании мастер уточнит длину и сложность дизайна.</section><section class="container detail"><h2>Работы и сравнения</h2><div id="gallery" data-group="1"></div></section><section class="section section--alt masters" id="masters">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">Мастера студии</h2>
+        </div>
+        <div class="masters__grid subset">
+          
+          
+          <article class="master-card">
+            <div class="master-card__photo portrait-ekaterina" aria-hidden="true"></div>
+            <h3 class="master-card__name">Екатерина</h3>
+            <p class="master-card__spec">Маникюр, педикюр, покрытие</p>
+            <p class="master-card__exp">Стаж 6 лет</p>
+            <p>Делает аппаратный педикюр и маникюр с однотонным покрытием.</p><button class="btn btn--outline btn--block" data-open-booking data-master="2">Записаться к мастеру</button>
+          <a class="more" href="raboty.html?master=2">Работы мастера →</a></article>
+          <article class="master-card">
+            <div class="master-card__photo portrait-milena" aria-hidden="true"></div>
+            <h3 class="master-card__name">Милена</h3>
+            <p class="master-card__spec">Маникюр, наращивание ногтей, дизайн</p>
+            <p class="master-card__exp">Стаж 4 года</p>
+            <p>Моделирует длину и форму ногтей, рисует дизайн вручную.</p><button class="btn btn--outline btn--block" data-open-booking data-master="3">Записаться к мастеру</button>
+          <a class="more" href="raboty.html?master=3">Работы мастера →</a></article>
+        </div>
+      </div>
+    </section><section class="container detail"><h2>Частые вопросы</h2><details name="faq"><summary>Как долго держится покрытие?</summary><p>Ориентир — 2–3 недели. Срок зависит от роста ногтей и нагрузки.</p></details><details name="faq"><summary>Нужна ли коррекция?</summary><p>Для наращённых ногтей есть отдельная коррекция формы и длины.</p></details><details name="faq"><summary>Сколько длится маникюр?</summary><p>Без покрытия — час, с цветом — два, с наращиванием — три.</p></details><details name="faq"><summary>Как подготовиться?</summary><p>Оставьте длину для подбора формы. При записи укажите, есть ли старое покрытие.</p></details><details name="faq"><summary>Снятие входит в цену?</summary><p>Да, для маникюра с покрытием. Отдельно снятие стоит 300 ₽.</p></details><details name="faq"><summary>Сколько стоит френч?</summary><p>300 ₽ за все ногти в дополнение к покрытию.</p></details></section><section class="container detail"><h2>Отзывы · примеры для макета</h2><div class="reviews__grid"><article class="review-card">★★★★★<p>Попросила сохранить длину. Получился аккуратный мягкий квадрат.</p><strong>Кира</strong> · Маникюр · 12.11.2026</article><article class="review-card">★★★★★<p>Сняли старый цвет, за два часа успели и покрытие.</p><strong>Анна</strong> · Маникюр · 13.11.2026</article><article class="review-card">★★★★★<p>Милена повторила рисунок с моего фото на двух ногтях.</p><strong>Лилия</strong> · Маникюр · 14.11.2026</article></div></section><section class="section contact-form" id="callback">
+      <div class="container contact-form__inner">
+        <div class="contact-form__intro">
+          <span class="section-head__kicker">Остались вопросы</span>
+          <h2 class="section-head__title">Оставьте контакты — перезвоним</h2>
+          <p class="contact-form__note">Подскажем по услугам, ценам и подберём удобное время. Это ни к чему не обязывает.</p>
+        </div>
+        <form class="form" id="callbackForm" novalidate><small>Учебная форма без отправки данных</small>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Имя</span>
+              <input class="field__input" type="text" name="name" placeholder="Как к вам обращаться" required>
+            </label>
+            <label class="field">
+              <span class="field__label">Телефон</span>
+              <input class="field__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </label>
+          </div>
+          <label class="checkbox">
+            <input type="checkbox" name="agree" required>
+            <span class="checkbox__box"></span>
+            <span class="checkbox__text">Согласна на <a href="soglasie.html" target="_blank" class="checkbox__link">обработку персональных данных</a></span>
+          </label>
+          <button class="btn btn--primary" type="submit">Перезвоните мне</button>
+          <p class="form__success" id="callbackSuccess" hidden>Спасибо! Заявка получена — администратор перезвонит в течение 30 минут.</p>
+        </form>
+      </div>
+    </section></main>
+
+  <!-- ===================== ПОДВАЛ ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <nav class="footer__nav" aria-label="Услуги">
+        <h2 class="footer__heading">Услуги</h2>
+        <a href="resnitsy.html" class="footer__nav-link">Ресницы</a>
+        <a href="manikyur.html" class="footer__nav-link">Маникюр</a>
+        <a href="pedikyur.html" class="footer__nav-link">Педикюр</a>
+        <a href="ceny.html" class="footer__nav-link">Цены</a>
+      </nav>
+      <nav class="footer__nav" aria-label="О студии">
+        <h2 class="footer__heading">О студии</h2>
+        <a href="raboty.html" class="footer__nav-link">Работы</a>
+        <a href="mastera.html" class="footer__nav-link">Мастера</a>
+        <a href="index.html#reviews" class="footer__nav-link">Отзывы</a>
+        <a href="akcii.html" class="footer__nav-link">Акции</a>
+        <a href="kontakty.html" class="footer__nav-link">Контакты</a>
+      </nav>
+      <div class="footer__contacts">
+        <h2 class="footer__heading">Контакты</h2>
+        <p class="footer__contact">Уфа, ул. Пушкина, 56, 2 этаж, офис 214</p>
+        <a class="footer__contact footer__contact--link" href="tel:+73472000000">+7 (347) 200-00-00</a>
+        <p class="footer__contact">Ежедневно 10:00–21:00</p>
+        <a class="footer__contact footer__contact--link" href="mailto:info@tonko-ufa.ru">info@tonko-ufa.ru</a>
+      </div>
+      <div class="footer__brand">
+        <h2 class="footer__heading">Мы в соцсетях</h2>
+        <div class="footer__socials">
+          <a href="https://vk.com/tonko_ufa" target="_blank" rel="noopener" class="footer__social" aria-label="ВКонтакте"><img src="icons/vk.png" class="social-vk" alt=""></a>
+          <a href="https://t.me/tonko_ufa" target="_blank" rel="noopener" class="footer__social" aria-label="Telegram"><img src="icons/tg.png" class="social-tg" alt=""></a>
+          <a href="https://wa.me/73472000000" target="_blank" rel="noopener" class="footer__social" aria-label="WhatsApp"><img src="icons/wa.png" class="social-wa" alt=""></a>
+        </div>
+        <button class="btn btn--primary" data-open-booking>Записаться</button>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <a class="footer__signature" href="index.html">Тонко · Студия ресниц, маникюра и педикюра в Уфе</a>
+      <p class="footer__legal">ИП Смирнова Анна Игоревна · ОГРНИП 000000000000000 · ИНН 000000000000</p>
+      <p class="footer__legal">
+        <a href="politika.html" class="footer__legal-link">Политика конфиденциальности</a>
+        <span class="footer__sep">·</span>
+        © <span id="year">2026</span> Тонко
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================== МОДАЛКА ЗАПИСИ ===================== -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal__overlay" data-close-booking></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-label="Запись">
+      <button class="modal__close" data-close-booking aria-label="Закрыть">×</button>
+      <div class="modal__content" id="bookingContent">
+        <h3 class="modal__title">Запись в студию</h3>
+        <p class="modal__subtitle">Учебная форма. Заявки из прототипа не отправляются.</p>
+        <form class="form" id="bookingForm" novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Имя *</span>
+              <input class="field__input" type="text" name="name" placeholder="Ваше имя" required>
+            </label>
+            <label class="field">
+              <span class="field__label">Телефон *</span>
+              <input class="field__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </label>
+          </div>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Услуги</span>
+              <select class="field__input field__select" name="service"></select>
+            </label>
+            <label class="field">
+              <span class="field__label">Мастер</span>
+              <select class="field__input field__select" name="master"></select>
+            </label>
+          </div>
+          <div class="chips" id="serviceChips" hidden></div><output id="bookingSum" aria-live="polite"></output><p id="matchNote"></p><p id="promoNote" class="promo-note" hidden></p>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Желаемая дата</span>
+              <input class="field__input" type="date" name="date">
+            </label>
+            <label class="field">
+              <span class="field__label">Удобное время</span>
+              <select class="field__input field__select" name="time">
+                <option value="">Не выбрано</option>
+                <option>10:00–14:00</option>
+                <option>14:00–18:00</option>
+                <option>18:00–21:00</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span class="field__label">Комментарий</span>
+            <textarea class="field__input field__textarea" name="comment" rows="2" placeholder="Пожелания, удобное время…"></textarea>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="agree" required>
+            <span class="checkbox__box"></span>
+            <span class="checkbox__text">Согласна на <a href="soglasie.html" target="_blank" class="checkbox__link">обработку персональных данных</a></span>
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Отправить заявку</button>
+          <p class="form__error" id="bookingError" hidden>Не удалось отправить, позвоните нам: +7 (347) 200-00-00</p>
+        </form>
+        <div id="bookingSuccess"></div>
+      </div>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх">
+    <svg class="to-top__ring" viewBox="0 0 52 52" aria-hidden="true">
+      <circle class="to-top__track" cx="26" cy="26" r="23"></circle>
+      <circle class="to-top__bar" cx="26" cy="26" r="23"></circle>
+      <path class="to-top__arrow" d="M26 34V18M18.5 25.5 26 18l7.5 7.5"></path>
+    </svg>
+  </button>
+
+  <button type="button" id="chatLauncher" class="chat-launch" aria-label="Открыть чат «Хочу как на фото»" aria-haspopup="dialog" aria-controls="tonkoChat" aria-expanded="false" hidden>
+    <svg viewBox="0 0 28 28" width="27" height="27" aria-hidden="true">
+      <path d="M15 4H10a7 7 0 0 0-7 7v4a7 7 0 0 0 5 6.7V26l6-4h4a7 7 0 0 0 7-7v-2M9 12h6m-6 4h9"/>
+      <path fill="#f8d8ae" stroke="none" d="M22 0c.8 4.4 1.6 5.2 6 6-4.4.8-5.2 1.6-6 6-.8-4.4-1.6-5.2-6-6 4.4-.8 5.2-1.6 6-6Z"/>
+    </svg>
+    <span>Хочу как на фото</span>
+  </button>
+  <dialog id="tonkoChat" class="chat" aria-labelledby="chatTitle">
+    <div class="chat__head">
+      <img src="icons/favicon.svg" alt="" width="44" height="44">
+      <div><h2 id="chatTitle">Помощник Тонко</h2><p id="chatMode">ИИ на вашем устройстве</p></div>
+      <button type="button" class="chat__icon" id="chatClose" aria-label="Закрыть чат" autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+      </button>
+    </div>
+    <div class="chat__thread" id="chatThread" tabindex="0" aria-label="Переписка">
+      <div id="chatLog" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <div id="chatProgress" role="status" hidden></div>
+      <div id="chatPreview" class="chat__preview" hidden>
+        <div class="chat__preview-photo">
+          <img id="chatImage" alt="Предпросмотр выбранного фото">
+          <button type="button" id="chatDiscard" class="chat__icon" aria-label="Удалить фото">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+          </button>
+        </div>
+        <p id="chatPhotoTip">Выберите один крупный план при дневном свете. Поместите то, что хотите повторить, в центр кадра.</p>
+        <p id="chatDestination"></p>
+        <a class="chat__terms" href="soglasie.html#photo" target="_blank" rel="noopener">Условия обработки фото ↗</a>
+        <label><input type="checkbox" id="chatConsent" autocomplete="off"> Согласна на обработку этого фото</label>
+        <button type="button" id="chatAnalyze" class="chat__action chat__action--primary" disabled>Подобрать услугу</button>
+      </div>
+    </div>
+    <div class="chat__bottom">
+      <div class="chat__tools">
+        <button id="chatMenu" type="button">Меню</button>
+        <button id="chatReset" type="button">Начать заново</button>
+      </div>
+      <form id="chatForm" autocomplete="off">
+        <input type="file" hidden id="chatFile" accept="image/jpeg,image/png,image/webp" aria-label="Фото ресниц, маникюра или педикюра">
+        <button type="button" class="chat__icon" id="chatAttach" aria-label="Прикрепить фото" title="Прикрепить фото">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2-3h6l2 3h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4"/></svg>
+        </button>
+        <input type="text" id="chatMessage" placeholder="Задайте вопрос…" maxlength="500" aria-label="Сообщение помощнику" enterkeyhint="send">
+        <button type="submit" class="chat__icon" id="chatSend" aria-label="Отправить сообщение" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 17 8-17 8 3-8-3-8Zm3 8h13"/></svg>
+        </button>
+      </form>
+    </div>
+  </dialog>
+  <script src="catalog.js?v=studio19"></script>
+  <script src="main.js?v=studio19"></script>
+  <script src="vision/features.js?v=1"></script>
+  <script src="vision/match.js?v=1"></script>
+  <script src="vision/local.js?v=1"></script>
+  <script src="chat.js?v=3"></script>
+</body>
+</html>
+
+
